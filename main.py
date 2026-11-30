@@ -277,6 +277,15 @@ def draw(c: Canvas):
         for toe in (-20, 0, 20):
             c.thick_line(px + toe, 642, px + toe, 666, FUR_DARK, 3)
 
+    # --- red collar hugging the chin, with a gold heart tag
+    c.arc(512, 520, 170, math.pi * 0.28, math.pi * 0.72,
+          (200, 60, 70), width=18)
+    c.arc(512, 520, 170, math.pi * 0.28, math.pi * 0.72,
+          (230, 90, 95), width=8)
+    c.fill_circle(512, 700, 18, (190, 130, 40))
+    c.fill_circle(512, 700, 15, (255, 205, 80))
+    c.heart(512, 698, 9, (200, 60, 70))
+
     # --- bone toy leaning on the basket (left side)
     bx, by = 170, 900
     c.thick_line(bx - 40, by - 14, bx + 40, by + 14, BONE, 26)
